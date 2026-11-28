@@ -48,6 +48,11 @@
         "raceReroll": 15,
         "traitReroll": 15
       }
-    }
+     },
+    "Code": {
+      "enabled": true,
+      "rewards": {
+        "zeni": 67,
+      }
   }
 }
