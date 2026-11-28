@@ -52,7 +52,8 @@
     "C0DE": {
       "enabled": true,
       "rewards": {
-        "zeni": 67,
+        "zeni": 67
       }
+    }
   }
 }
