@@ -48,12 +48,6 @@
         "raceReroll": 15,
         "traitReroll": 15
       }
-     },
-    "C0DE": {
-      "enabled": true,
-      "rewards": {
-        "zeni": 67
-      }
     }
   }
 }
