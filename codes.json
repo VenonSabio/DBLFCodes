@@ -20,28 +20,14 @@
         "raceReroll": 3
       }
     },
-    "GoatedDan": {
+    "CHRISTMASUPDATE": {
       "enabled": true,
       "rewards": {
-        "zeni": 350000,
-        "traitReroll": 14
+        "zeni": 500000,
+        "x2Xp": 1200
       }
     },
-    "OPTIMIZATIONS!": {
-      "enabled": true,
-      "rewards": {
-        "zeni": 1250000,
-        "traitReroll": 97
-      }
-    },
-    "BUGFIXES2": {
-      "enabled": true,
-      "rewards": {
-        "zeni": 850000,
-        "traitReroll": 67
-      }
-    },
-    "UPDATE15": {
+    "SantaGokuIsBack!": {
       "enabled": true,
       "rewards": {
         "zeni": 600000,
